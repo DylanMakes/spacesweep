@@ -16,6 +16,8 @@ Extract the macOS ZIP and move SpaceSweep.app to Applications. Open it, choose a
 
 Moving files requires confirmation. Duplicate removal rechecks the contents and requires an unselected matching copy. Trash can be restored in Finder. Disk space is reclaimed when Trash is emptied.
 
+The current version does not keep a persistent cleanup history. Review moved files in Finder’s Trash and use Put Back to restore them.
+
 ## Limitations
 
 Hidden files, package contents and symbolic links are skipped. Unreadable files may be omitted. Scanning large folders can take time. Folder totals count logical file sizes and may differ from actual disk usage. The app is ad hoc signed and unnotarized. For public distribution, use a Developer ID signature and notarization.
